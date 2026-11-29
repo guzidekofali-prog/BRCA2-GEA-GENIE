@@ -2,7 +2,7 @@
 
 R code for the study:
 
-> Kofalı Ayakdaş G, Kutlu Ö. Genomic Context of BRCA2 Alterations in Gastroesophageal Adenocarcinoma: A Large-Scale Analysis of AACR Project GENIE. Submitted to the International Journal of Molecular Sciences.
+> Kofalı Ayakdaş G, Kutlu Ö. Hypermutation and the Genomic Context of BRCA2 Alterations in Gastroesophageal Adenocarcinoma: A Large-Scale Analysis of AACR Project GENIE. Submitted to the International Journal of Molecular Sciences.
 
 The code reproduces every number, table and figure in the article and its Supplementary Materials. It uses only public, de-identified data from AACR Project GENIE (release v20.0-public). No patient-level data are stored in this repository.
 
